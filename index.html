@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRD App - Week 12</title>
+    <!-- Link to Bootstrap from node_modules -->
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 class="text-center mb-4">CRD Application</h1>
+
+    <!-- Form to Add Item -->
+    <form id="itemForm" class="mb-4">
+        <div class="input-group">
+            <input type="text" id="itemInput" class="form-control" placeholder="Enter item name" required>
+            <button class="btn btn-primary" type="submit">Add Item</button>
+        </div>
+    </form>
+
+    <!-- Display Items -->
+    <ul id="itemList" class="list-group"></ul>
+
+    <!-- Include Bootstrap JS and your script -->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+    <script src="script.js"></script>
+</body>
